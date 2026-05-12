@@ -20,4 +20,6 @@ Resultatet af det hele? Jeg bruger min energi på at tænke — på arkitektur, 
 
 Det er ikke doven udvikling. Det er fokuseret udvikling.
 
+Og det bedste af det hele? Jeg elsker at arbejde med Claude Code på mine Android-enheder via Termux. Al denne arkitektur, alle disse beslutninger — taget fra en telefon eller tablet. Udviklingsmiljøet er bogstaveligt talt i lommen.
+
 Jeg er nysgerrig: hvordan arbejder I andre med AI i jeres udviklingsflow? Har I fundet måder at strukturere kontekst og beslutninger på, som virker godt? Jeg tager imod al feedback og hører meget gerne om jeres erfaringer — uanset om I er landet på noget helt andet end mig.
