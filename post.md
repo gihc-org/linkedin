@@ -22,4 +22,6 @@ Det er ikke doven udvikling. Det er fokuseret udvikling.
 
 Og det bedste af det hele? Jeg elsker at arbejde med Claude Code på mine Android-enheder via Termux. Al denne arkitektur, alle disse beslutninger — taget fra en telefon eller tablet. Udviklingsmiljøet er bogstaveligt talt i lommen.
 
+Det kræver dog stadig opmærksomhed. AI er ikke ufejlbarlig. Jeg bad engang Claude om at sætte et testmiljø op — den valgte at bruge den samme database som produktion. Man er stadig nødt til at holde AI lidt i ørene og tænke kritisk over de valg den træffer.
+
 Jeg er nysgerrig: hvordan arbejder I andre med AI i jeres udviklingsflow? Har I fundet måder at strukturere kontekst og beslutninger på, som virker godt? Jeg tager imod al feedback og hører meget gerne om jeres erfaringer — uanset om I er landet på noget helt andet end mig.
