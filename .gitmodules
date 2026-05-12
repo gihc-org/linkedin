@@ -1,0 +1,6 @@
+[submodule ".guidelines"]
+	path = .guidelines
+	url = https://github.com/gihc-org/guidelines.git
+[submodule ".adrs"]
+	path = .adrs
+	url = https://github.com/gihc-org/adrs.git
